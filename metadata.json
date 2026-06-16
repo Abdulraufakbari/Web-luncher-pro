@@ -1,0 +1,6 @@
+{
+  "name": "WebLauncher Pro",
+  "description": "A secure web browser and QR scan launcher with history and database and voice input.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
